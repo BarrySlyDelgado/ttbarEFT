@@ -11,7 +11,8 @@ if __name__ == '__main__':
                                     "dynamic_data_reduction": ["src", "pyproject.toml"]},
                 # extra_pip = ['dynamic-data-reduction'],
                 # extra_pip=['mt2'],
-                extra_conda=["fsspec-xrootd"]
+                extra_conda=["fsspec-xrootd"],
+                quick=True
             )
 
     tend = time.time()
